@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dance Tracker</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="container-fluid">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="/">Dance Tracker</a>
+      <div class="navbar-nav">
+        <a class="nav-link" href="/items">View Routines</a>
+        <a class="nav-link" href="/addItem">Add Routine</a>
+      </div>
+    </div>
+  </nav>
+
+  <h1><%= itemDetails.title %></h1>
+  <p><strong>Description:</strong> <%= itemDetails.description %></p>
+  <p><strong>Comment:</strong> <%= itemDetails.comment %></p>
+
+  <a class="btn btn-secondary" href="/items">Back to List</a>
+</body>
+</html>
